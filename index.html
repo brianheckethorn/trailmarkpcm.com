@@ -105,8 +105,9 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.04;letter-spa
   .mobile-menu.open{display:flex;}
 }
 .mobile-menu{display:none;flex-direction:column;gap:4px;padding:10px var(--gut) 20px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:var(--shadow-md);}
-.mobile-menu a{padding:13px 14px;font-size:16px;font-weight:700;color:var(--ink-soft);border-radius:10px;}
-.mobile-menu a:hover{background:#fff;}
+.mobile-menu a{padding:13px 14px;font-size:16px;font-weight:700;border-radius:10px;}
+.mobile-menu a:not(.btn-navy){color:var(--ink-soft);}
+.mobile-menu a:not(.btn-navy):hover{background:#fff;}
 .mobile-menu .btn{margin-top:8px;}
 
 /* ── HERO ── */
